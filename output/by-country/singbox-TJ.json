@@ -4,30 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 01 - xiaohe",
-      "server": "72.5.43.195",
-      "server_port": 443,
-      "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
-      "tls": {
-        "enabled": true,
-        "server_name": "buch-3.turbo-tunnel.com",
-        "insecure": false
-      }
+      "type": "shadowsocks",
+      "tag": "🇹🇯 TJ 01 - xiaohe",
+      "server": "16.192.160.83",
+      "server_port": 21656,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "sQZmP/odcgBN4wWgtUaKZ/aLjyRx4SarOFWNIRk7yhU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇴 罗马尼亚 (Romania) 01 - xiaohe"
+        "🇹🇯 TJ 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇴 罗马尼亚 (Romania) 01 - xiaohe"
+        "🇹🇯 TJ 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
